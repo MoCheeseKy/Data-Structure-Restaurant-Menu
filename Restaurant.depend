@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1765376190 source:f:\struktur data\tubes\restaurant\restaurant.cpp
+	"restaurant.h"
+
+1765375909 f:\struktur data\tubes\restaurant\restaurant.h
+	<iostream>
+	<string>
+
